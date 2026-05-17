@@ -38,8 +38,6 @@ export function HomeScreen() {
 const  styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
     gap: 16,
     backgroundColor: '#e8f5e9',
     padding: 24,
@@ -49,5 +47,6 @@ const  styles = StyleSheet.create({
     fontWeight: 'bold',
     marginBottom: 32,
     color: '#1b5e20',
+    alignSelf: 'center'
   },
 })
